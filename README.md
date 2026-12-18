@@ -32,8 +32,8 @@
 </td>
 <td>
 
-![Rank](https://img.shields.io/badge/🏆%20Rank-8-blueviolet?style=for-the-badge)<br>
-![Points](https://img.shields.io/badge/⭐%20Points-13127-ff69b4?style=for-the-badge)<br>
+![Rank](https://img.shields.io/badge/🏆%20Rank-13-blueviolet?style=for-the-badge)<br>
+![Points](https://img.shields.io/badge/⭐%20Points-13074-ff69b4?style=for-the-badge)<br>
 ![Best Rank](https://img.shields.io/badge/🥇%20Best%20Rank-6-brightgreen?style=for-the-badge)<br>
 ![Country](https://img.shields.io/badge/🌍%20Country-Ghana-orange?style=for-the-badge)<br><br>
 
@@ -50,7 +50,7 @@
 
 <br>
 
-_Last updated: 2026-12-15 04:43:22 UTC_
+_Last updated: 2026-12-18 14:47:51 UTC_
 
 </div>
 

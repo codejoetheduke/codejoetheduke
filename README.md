@@ -28,12 +28,12 @@
 <table>
 <tr>
 <td width="250" align="center">
-  <img src="https://zindi-public-release.s3.eu-west-2.amazonaws.com/uploads/user/avatar/84824/w400_ee1589c9-afae-4ffd-9b68-1c80d1bf3aac.jpg" width="200"/>
+  <img src="https://zindi-public-release.s3.eu-west-2.amazonaws.com/uploads/user/avatar/84824/w400_0b872f10-cad1-4adc-8bc5-b1ac1ffede75.jpg" width="200"/>
 </td>
 <td>
 
 ![Rank](https://img.shields.io/badge/🏆%20Rank-13-blueviolet?style=for-the-badge)<br>
-![Points](https://img.shields.io/badge/⭐%20Points-13074-ff69b4?style=for-the-badge)<br>
+![Points](https://img.shields.io/badge/⭐%20Points-12997-ff69b4?style=for-the-badge)<br>
 ![Best Rank](https://img.shields.io/badge/🥇%20Best%20Rank-6-brightgreen?style=for-the-badge)<br>
 ![Country](https://img.shields.io/badge/🌍%20Country-Ghana-orange?style=for-the-badge)<br><br>
 
@@ -50,7 +50,7 @@
 
 <br>
 
-_Last updated: 2026-12-18 14:47:51 UTC_
+_Last updated: 2026-12-21 17:42:49 UTC_
 
 </div>
 
